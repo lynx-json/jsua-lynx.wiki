@@ -60,7 +60,7 @@ var controlsToStyle = select("[data-lynx-hints~=group] > [data-lynx-hints~=link]
 
 ### Use Predicates Rather than CSS Selectors
 
-We could solve the problem by using CSS Selectors with no regard for context,
+We could solve the problem by only using CSS Selectors without context,
 relying instead on predicates to establish context:
 
 ```js
@@ -69,4 +69,6 @@ var controlsToStyle = select("[data-lynx-hints~=link], [data-lynx-hints~=submit]
 ```
 
 If the `semanticChildOf` filter ignores both `content` wrappers and
-presentation-specific wrappers, we're done.
+presentation-specific wrappers, we're done. There may be a performance penalty
+because we're less reliant on native query selectors, but that seems like a
+fair risk to take.
