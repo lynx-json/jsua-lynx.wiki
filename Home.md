@@ -1,4 +1,4 @@
 JSUA Lynx Wiki
 ==============================================
 
-[Notes on Semantic Selection](./semantic-selection.md)
+[Notes on Semantic Selection](./semantic-selection/)
