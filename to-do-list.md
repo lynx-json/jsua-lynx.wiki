@@ -16,15 +16,16 @@ I don't care how we track this — if we want to create a project board with tas
   - [x] hints
   - [x] visibility
   - [x] name
+  - [ ] realm
   - [x] scope
-  - [ ] context
+  - [ ] focus
   - [x] input
   - [x] options
   - [x] option
   - [x] labeledBy 
   - [x] submitter 
-  - validation (see below)
   - [ ] data properties
+  - [ ] focus
 - [x] a view builder for the following hints (src/builders)
   - [x] text
   - [x] text input
@@ -36,5 +37,33 @@ I don't care how we track this — if we want to create a project board with tas
   - [x] form
   - [x] link
   - [x] submit
+- [ ] when a view is attached?/finished? and the content URL contains a hash or view contains a `focus` property, resolve and focus the related view, if found
+- [ ] submit a form (an example implementation is in jsua-example config.js)
+- [ ] build a form data set (an example implementation is in jsua-example config.js)
+- [ ] follow a link (an example implementation is in jsua-example config.js)
+- [ ] send on change (submit)
+- [ ] follow on delay (link)
+- [ ] when visibility changes, raise an event
 - [ ] validation
-  - [ ] formatted attribute and post-edit format behavior
+  - [ ] when finished, raise a validation state change event to indicate validation state
+  - [ ] when done editing, evaluate validation constraints to determine new validation state
+  - [ ] when validation state changes, raise a validation state change event to indicate validation state
+  - [ ] when validation state changes, set visibility of related views
+  - [ ] when done editing and valid, format an input value per text constraint's format attribute
+- [ ] validators
+  - [ ] required
+  - [ ] text
+  - [ ] number
+  - [ ] content
+  - [ ] allow for validation constraint extensions via a registry
+- [ ] options
+  - [ ] when a view gains the role of options for an input view, raise an event
+  - [ ] when a view loses the role of options for an input view, raise an event
+  - [ ] when a view gains the role of option for an input view, raise an event
+  - [ ] when a view loses the role of option for an input view, raise an event
+  - [ ] when an option's selected state changes, raise an event
+  - [ ] when an option is selected, set the input view's value
+  - [ ] when an option is deselected, clear the input view's value
+  - [ ] keyboard behavior up, down, left, right, space (select/deselect), etc.
+- [ ] attachers
+  - [ ] scope/realm attacher
