@@ -43,6 +43,7 @@ I don't care how we track this — if we want to create a project board with tas
 - [ ] send on change (submit)
 - [ ] follow on delay (link)
 - [ ] when visibility changes, raise an event
+- [ ] submitter behavior
 - [ ] validation
   - [ ] when finished, raise a validation state change event to indicate validation state
   - [ ] when done editing, evaluate validation constraints to determine new validation state
