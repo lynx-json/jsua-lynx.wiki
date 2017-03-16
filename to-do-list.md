@@ -14,6 +14,7 @@ I don't care how we track this — if we want to create a project board with tas
       - resolve a view builder function for the node based on hint and input
       - invoke the view builder function
       - add common characteristics to the view including:
+
         - [x] hints
         - [x] visibility
         - [x] name
