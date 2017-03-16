@@ -14,18 +14,18 @@ I don't care how we track this — if we want to create a project board with tas
       - resolve a view builder function for the node based on hint and input
       - invoke the view builder function
       - add common characteristics to the view including:
-          - [x] hints
-          - [x] visibility
-          - [x] name
-          - [x] scope
-          - [ ] context
-          - [x] input
-          - [x] options
-          - [x] option
-          - [x] labeledBy 
-          - [x] submitter 
-          - validation (see below)
-          - [ ] data properties
+        - [x] hints
+        - [x] visibility
+        - [x] name
+        - [x] scope
+        - [ ] context
+        - [x] input
+        - [x] options
+        - [x] option
+        - [x] labeledBy 
+        - [x] submitter 
+        - validation (see below)
+        - [ ] data properties
 - [x] a view builder for the following hints (src/builders)
   - [x] text
   - [x] text input
