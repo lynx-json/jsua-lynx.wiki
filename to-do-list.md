@@ -25,7 +25,6 @@ I don't care how we track this — if we want to create a project board with tas
   - [x] labeledBy 
   - [x] submitter 
   - [ ] data properties
-  - [ ] focus
 - [x] a view builder for the following hints (src/builders)
   - [x] text
   - [x] text input
