@@ -42,19 +42,19 @@ I don't care how we track this — if we want to create a project board with tas
 - [ ] follow a link (an example implementation is in jsua-example config.js)
 - [ ] send on change (submit)
 - [ ] follow on delay (link)
-- [ ] when visibility changes, raise an event
+- [x] when visibility changes, raise an event (view function `lynxSetVisibility` raises event)
 - [ ] submitter behavior
-- [ ] validation
-  - [ ] when finished, raise a validation state change event to indicate validation state
-  - [ ] when done editing, evaluate validation constraints to determine new validation state
-  - [ ] when validation state changes, raise a validation state change event to indicate validation state
-  - [ ] when validation state changes, set visibility of related views
-  - [ ] when done editing and valid, format an input value per text constraint's format attribute
+- [x] validation
+  - [x] when finished, raise a validation state change event to indicate validation state
+  - [x] when done editing, evaluate validation constraints to determine new validation state
+  - [x] when validation state changes, raise a validation state change event to indicate validation state
+  - [x] when validation state changes, set visibility of related views
+  - [x] when done editing and valid, format an input value per text constraint's format attribute
 - [ ] validators
-  - [ ] required
-  - [ ] text
-  - [ ] number
-  - [ ] content
+  - [x] required
+  - [x] text
+  - [x] number
+  - [x] content
   - [ ] allow for validation constraint extensions via a registry
 - [ ] options
   - [ ] when a view gains the role of options for an input view, raise an event
