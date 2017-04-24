@@ -36,14 +36,7 @@ I don't care how we track this — if we want to create a project board with tas
   - [x] form
   - [x] link
   - [x] submit
-- [ ] when a view is attached?/finished? and the content URL contains a hash or view contains a `focus` property, resolve and focus the related view, if found
-- [ ] submit a form (an example implementation is in jsua-example config.js)
-- [ ] build a form data set (an example implementation is in jsua-example config.js)
-- [ ] follow a link (an example implementation is in jsua-example config.js)
-- [ ] send on change (submit)
-- [ ] follow on delay (link)
 - [x] when visibility changes, raise an event (view function `lynxSetVisibility` raises event)
-- [ ] submitter behavior
 - [x] validation
   - [x] when finished, raise a validation state change event to indicate validation state
   - [x] when done editing, evaluate validation constraints to determine new validation state
@@ -57,13 +50,20 @@ I don't care how we track this — if we want to create a project board with tas
   - [x] content
   - [ ] allow for validation constraint extensions via a registry
 - [ ] options
-  - [ ] when a view gains the role of options for an input view, raise an event
-  - [ ] when a view loses the role of options for an input view, raise an event
-  - [ ] when a view gains the role of option for an input view, raise an event
-  - [ ] when a view loses the role of option for an input view, raise an event
-  - [ ] when an option's selected state changes, raise an event
-  - [ ] when an option is selected, set the input view's value
-  - [ ] when an option is deselected, clear the input view's value
+  - [x] when a view gains the role of options for an input view, raise an event
+  - [x] when a view loses the role of options for an input view, raise an event
+  - [x] when a view gains the role of option for an input view, raise an event
+  - [x] when a view loses the role of option for an input view, raise an event
+  - [x] when an option's selected state changes, raise an event
+  - [x] when an option is selected, set the input view's value
+  - [x] when an option is deselected, clear the input view's value
   - [ ] keyboard behavior up, down, left, right, space (select/deselect), etc.
 - [ ] attachers
   - [ ] scope/realm attacher
+- [ ] submitter behavior
+- [ ] when a view is attached?/finished? and the content URL contains a hash or view contains a `focus` property, resolve and focus the related view, if found
+- [ ] submit a form (an example implementation is in jsua-example config.js)
+- [ ] build a form data set (an example implementation is in jsua-example config.js)
+- [ ] follow a link (an example implementation is in jsua-example config.js)
+- [ ] send on change (submit)
+- [ ] follow on delay (link)
