@@ -62,8 +62,8 @@ I don't care how we track this — if we want to create a project board with tas
   - [ ] scope/realm attacher
 - [ ] `submitter` property support
 - [ ] when a view is attached?/finished? and the content URL contains a hash or view contains a `focus` property, resolve and focus the related view, if found
-- [ ] submit a form (an example implementation is in jsua-example config.js)
-- [ ] build a form data set (an example implementation is in jsua-example config.js)
-- [ ] follow a link (an example implementation is in jsua-example config.js)
+- [x] link click listener
+- [x] submit click listener
+- [x] build a form data set
 - [ ] send on change (submit)
 - [ ] follow on delay (link)
