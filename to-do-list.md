@@ -58,12 +58,12 @@ I don't care how we track this — if we want to create a project board with tas
   - [x] when an option is selected, set the input view's value
   - [x] when an option is deselected, clear the input view's value
   - [ ] keyboard behavior up, down, left, right, space (select/deselect), etc.
+- [x] link click listener
+- [x] submit click listener
+- [x] build a form data set
 - [ ] attachers
   - [ ] scope/realm attacher
 - [ ] `submitter` property support
 - [ ] when a view is attached?/finished? and the content URL contains a hash or view contains a `focus` property, resolve and focus the related view, if found
-- [x] link click listener
-- [x] submit click listener
-- [x] build a form data set
 - [ ] send on change (submit)
 - [ ] follow on delay (link)
