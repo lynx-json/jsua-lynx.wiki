@@ -67,3 +67,10 @@ I don't care how we track this — if we want to create a project board with tas
 - [ ] when a view is attached?/finished? and the content URL contains a hash or view contains a `focus` property, resolve and focus the related view, if found
 - [ ] send on change (submit)
 - [ ] follow on delay (link)
+
+
+### Other Stuff
+
+This is a list of other things we have encountered in the past that I am excluding from this repo for now, but we may need to consider in the future again.
+
+- last known good URL to support a retry feature (this would probably be outside of `jsua` and `jsua-lynx` and be part of an integration instead)
