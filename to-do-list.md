@@ -16,14 +16,14 @@ I don't care how we track this — if we want to create a project board with tas
   - [x] hints
   - [x] visibility
   - [x] name
-  - [ ] realm
+  - [x] realm
   - [x] scope
-  - [ ] focus
   - [x] input
   - [x] options
   - [x] option
   - [x] labeledBy 
   - [x] submitter 
+  - [ ] focus
   - [ ] data properties
 - [x] a view builder for the following hints (src/builders)
   - [x] text
@@ -63,10 +63,11 @@ I don't care how we track this — if we want to create a project board with tas
 - [x] build a form data set
 - [x] attachers
   - [x] scope/realm attacher
+- [x] send on change (submit)
+- [x] follow on delay (link)
 - [ ] `submitter` property support
 - [ ] when a view is attached?/finished? and the content URL contains a hash or view contains a `focus` property, resolve and focus the related view, if found
-- [ ] send on change (submit)
-- [ ] follow on delay (link)
+
 
 
 ### Other Stuff
